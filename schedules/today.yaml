@@ -1,0 +1,39 @@
+calendar: Работа
+date: "2026-01-04"
+
+tasks:
+  - name: Deep Work Block 1
+    start: "09:00"
+    end: "11:00"
+
+  - name: Break / Walk
+    start: "11:00"
+    end: "11:30"
+
+  - name: Deep Work Block 2
+    start: "11:30"
+    end: "13:00"
+
+  - name: Boredom (No Input)
+    start: "13:00"
+    end: "14:00"
+
+  - name: Lunch
+    start: "14:00"
+    end: "15:00"
+
+  - name: Deep Work Block 3
+    start: "15:30"
+    end: "17:00"
+
+  - name: Movement
+    start: "17:00"
+    end: "18:00"
+
+  - name: Boredom / Low Stimulation
+    start: "18:00"
+    end: "19:00"
+
+  - name: Wind Down
+    start: "21:00"
+    end: "22:00"
